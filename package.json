@@ -1,0 +1,14 @@
+{
+  "name": "git-collaboration-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A practical lab for professional Git and GitHub collaboration workflows.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  }
+}
